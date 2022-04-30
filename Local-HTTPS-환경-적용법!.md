@@ -10,3 +10,5 @@ mkcert localhost
 
 yarn httpsdev 명령어 엔터
 그럼 https://localhost:3000 에 개발환경이 https로 적용됩니다.
+
+관련PR: https://github.com/depromeet/11th_7team_web/pull/89
